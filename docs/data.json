@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:30+03:00",
+ "generated_at": "2026-12-09T19:49+03:00",
  "timezone": "Europe/Moscow",
  "since": "2023-01-01",
  "owner": "artemiiShabanov",
@@ -540,7 +540,7 @@
    "color": "#ffd166",
    "commits_total": 469,
    "active_days": 28,
-   "commits_30d": 323,
+   "commits_30d": 296,
    "last_commit": "2026-12-08",
    "last_message": "Терминальная оболочка и проба графического спринта",
    "pushed_at": "2026-12-08T11:31:52Z",
