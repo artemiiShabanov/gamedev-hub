@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:49+03:00",
+ "generated_at": "2026-12-10T21:17+03:00",
  "timezone": "Europe/Moscow",
  "since": "2023-01-01",
  "owner": "artemiiShabanov",
@@ -538,12 +538,12 @@
    "store": "",
    "tracker": "github-issues",
    "color": "#ffd166",
-   "commits_total": 469,
-   "active_days": 28,
-   "commits_30d": 296,
-   "last_commit": "2026-12-08",
-   "last_message": "Терминальная оболочка и проба графического спринта",
-   "pushed_at": "2026-12-08T11:31:52Z",
+   "commits_total": 473,
+   "active_days": 30,
+   "commits_30d": 272,
+   "last_commit": "2026-12-10",
+   "last_message": "Добавить режим рекордов мини-игр и применить акцент терминала к цифровому дождю",
+   "pushed_at": "2026-12-10T05:42:00Z",
    "progress": {
     "done": 148,
     "total": 149,
@@ -996,6 +996,12 @@
   },
   "2026-12-08": {
    "the-games": 1
+  },
+  "2026-12-09": {
+   "the-games": 1
+  },
+  "2026-12-10": {
+   "the-games": 3
   }
  }
 }
