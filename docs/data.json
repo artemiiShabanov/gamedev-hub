@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:17+03:00",
+ "generated_at": "2026-12-11T22:39+03:00",
  "timezone": "Europe/Moscow",
  "since": "2023-01-01",
  "owner": "artemiiShabanov",
@@ -540,7 +540,7 @@
    "color": "#ffd166",
    "commits_total": 473,
    "active_days": 30,
-   "commits_30d": 272,
+   "commits_30d": 231,
    "last_commit": "2026-12-10",
    "last_message": "Добавить режим рекордов мини-игр и применить акцент терминала к цифровому дождю",
    "pushed_at": "2026-12-10T05:42:00Z",
