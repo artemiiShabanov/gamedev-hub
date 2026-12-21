@@ -110,4 +110,4 @@
 - Новый проект: `python3 tools/new_project.py MyGame --tagline "..."`.
 - Автосборка: раз в сутки и при каждом пуше, см. `.github/workflows/dashboard.yml`.
 
-<sub>Обновлено 2026-12-20T12:26+03:00 (Europe/Moscow)</sub>
+<sub>Обновлено 2026-12-21T13:40+03:00 (Europe/Moscow)</sub>
